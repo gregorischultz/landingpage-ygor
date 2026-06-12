@@ -29,15 +29,15 @@ export default function App() {
       <FAQ />
       <Pricing />
       <FinalCTA />
-      <footer style={{
-        background: '#0a0a0a',
-        borderTop: '1px solid #1a1a1a',
-        padding: '1.5rem',
-        textAlign: 'center',
-        fontSize: '0.72rem',
-        color: 'var(--text-muted)',
-      }}>
-        © {new Date().getFullYear()} Guitar Express · Tous droits réservés
+      <footer style={{ background: '#0a0a0a', borderTop: '1px solid #1a1a1a' }}>
+        <div className="container" style={{
+          padding: '1.5rem 1.25rem',
+          textAlign: 'center',
+          fontSize: '0.72rem',
+          color: 'var(--text-muted)',
+        }}>
+          © {new Date().getFullYear()} Guitar Express · Tous droits réservés
+        </div>
       </footer>
     </>
   )
